@@ -5,26 +5,27 @@ Daily research digest for tech teams. Pulls top updates from curated tech source
 This repo is a **full OpenClaw agent workspace** (includes required workspace .md files) plus workflow assets.
 
 ## What this repo includes
-- **Full agent workspace files**: AGENTS.md, SOUL.md, USER.md, IDENTITY.md, TOOLS.md, HEARTBEAT.md, BOOTSTRAP.md
-- **Workflow assets** (browser-first research)
-- **Source list** (RSS + sites)
-- **OpenClaw config template**
-- **Digest format template**
+- **Workspace folder** (`/workspace`) containing full OpenClaw agent files
+- **Workflow assets** (browser-first research) inside `/workspace`
+- **Workflow doc** (`/workspace/WORKFLOW.md`)
+- **Source list** (`/workspace/sources.yml`)
+- **OpenClaw config template** (`openclaw.json.example`)
 - **Setup guide**
+- **Skills** (`/skills`)
 
 ## Quick Start
 1) **Clone repo**
-2) Point OpenClaw to this workspace by setting:
+2) Point OpenClaw to the workspace folder:
    ```json
-   { "agents": { "defaults": { "workspace": "/path/to/research-digest-agent" } } }
+   { "agents": { "defaults": { "workspace": "/path/to/research-digest-agent/workspace" } } }
    ```
 3) Copy config template:
    ```bash
    cp openclaw.json.example ~/.openclaw/openclaw.json
    ```
 4) Set your Telegram details in `.env` (see `.env.example`).
-5) Update sources in `sources.yml` if needed.
-6) Run the daily workflow manually or schedule with cron (see `cron/` examples).
+5) Update sources in `workspace/sources.yml` if needed.
+6) Run the daily workflow manually or schedule with cron (see `workspace/cron/` examples).
 
 > Note: The workflow is **browser-based** for research (no API keys needed for most sources). For X/Twitter, login in the browser is required.
 

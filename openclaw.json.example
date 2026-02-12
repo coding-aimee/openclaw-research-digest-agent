@@ -9,7 +9,7 @@
       "id": "research-digest",
       "name": "Research Digest Agent",
       "description": "Daily tech research digest via browser-first workflow",
-      "promptFile": "./prompts/research-digest.md"
+      "promptFile": "./workspace/prompts/research-digest.md"
     }
   ]
 }
