@@ -1,0 +1,25 @@
+rss:
+  - name: Hacker News
+    url: https://news.ycombinator.com/rss
+  - name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+  - name: TechCrunch
+    url: https://techcrunch.com/feed/
+  - name: Ars Technica
+    url: http://feeds.arstechnica.com/arstechnica/index
+  - name: MIT Technology Review
+    url: https://www.technologyreview.com/feed/
+  - name: AWS Blog
+    url: https://aws.amazon.com/blogs/aws/feed/
+  - name: Google AI Blog
+    url: https://ai.googleblog.com/feeds/posts/default
+
+browser_sources:
+  - name: Reddit r/programming (hot)
+    url: https://www.reddit.com/r/programming/
+  - name: Reddit r/MachineLearning (hot)
+    url: https://www.reddit.com/r/MachineLearning/
+  - name: Stack Overflow Hot Network Questions
+    url: https://stackoverflow.com/questions?tab=hot
+  - name: X/Twitter (Tech lists)
+    url: https://x.com

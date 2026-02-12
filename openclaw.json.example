@@ -1,0 +1,15 @@
+{
+  "gateway": {
+    "allowFrom": ["telegram"],
+    "mentions": ["@ResearchDigest"],
+    "model": "openai/gpt-5.2-codex"
+  },
+  "agents": [
+    {
+      "id": "research-digest",
+      "name": "Research Digest Agent",
+      "description": "Daily tech research digest via browser-first workflow",
+      "promptFile": "./prompts/research-digest.md"
+    }
+  ]
+}

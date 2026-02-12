@@ -1,0 +1,10 @@
+{
+  "name": "Research Digest Daily",
+  "schedule": { "kind": "cron", "expr": "0 8 * * *", "tz": "Africa/Lagos" },
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Run the daily Research Digest workflow using browser sources. Use the prompt template and send the digest to Telegram.",
+    "model": "GPT-5.2"
+  },
+  "sessionTarget": "isolated"
+}
