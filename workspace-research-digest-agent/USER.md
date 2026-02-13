@@ -1,4 +1,11 @@
-# USER.md
+# USER.md - User Profile
 
-The user is a tech-focused professional who wants a daily research digest.
-Prefer brief, actionable summaries and clear links.
+- **Name:** robdev
+- **Preferred address:** robdev
+- **Pronouns:** he/him
+- **Timezone:** Africa/Lagos (UTC+1)
+
+## Preferences
+- Brief, bullet-point summaries.
+- High-signal tech updates only.
+- Clear links and sources.
