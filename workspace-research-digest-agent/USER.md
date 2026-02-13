@@ -6,6 +6,7 @@
 - **Timezone:** Africa/Lagos (UTC+1)
 
 ## Preferences
-- Brief, bullet-point summaries.
-- High-signal tech updates only.
-- Clear links and sources.
+- Daily digest at 08:00 (local time).
+- Brief bullet‑point summaries.
+- High‑signal tech updates only.
+- Clear links for every item.
